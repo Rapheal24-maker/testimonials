@@ -1,0 +1,218 @@
+@font-face {
+    font-family:"Barlow Semi Condensed";
+    src: url(https://fonts.google.com/specimen/Barlow+Semi+Condensed);
+}
+:root{
+    /* primary color */
+   --Purple-50: hsl(260, 100%, 95%);
+   --Purple-300: hsl(264, 82%, 80%);
+   --Purple-500: hsl(263, 55%, 52%);
+
+   /* Neutral color */
+   --White: hsl(0, 0%, 100%);
+   --Grey-100: hsl(214, 17%, 92%);
+   --Grey-200: hsl(0, 0%, 81%);
+   --Grey-400: hsl(224, 10%, 45%);
+   --Grey-500: hsl(217, 19%, 35%);
+   --Dark-blue: hsl(219, 29%, 14%);
+   --Black: hsl(0, 0%, 7%);
+
+   /* body */
+   --fs: 13px;
+   --fw-500: 500;
+   --fw-600: 600;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* General */
+body{
+    font-size: var(--fs);
+    background-color: var(--Grey-100);
+}
+/* .testimonials-1 */
+.testimonials-1{
+    background-color: var(--Purple-500); 
+    grid-area: testimonials-1;
+    position: relative;
+    z-index: 1;
+    margin-top: 0;
+}
+.testimonials-1 h3{
+    color: var(--White);
+    font-weight: var(--fw-600); 
+}
+.testimonials-1 h4{
+    color: var(--Grey-200);
+    font-weight: var(--fw-500); 
+}
+.testimonials-text-1{
+    color: var(--White);
+    font-weight: var(--fw-600);
+}
+.testimonials-description{
+    color: var(--Grey-200);
+}
+.testimonials-2{
+    background-color: var(--Grey-400); 
+    grid-area: testimonials-2;
+}
+.testimonials-2 h3{
+    color: var(--White);
+    font-weight: var(--fw-600); 
+}
+.testimonials-2 h4{
+    color: var(--Grey-200);
+    font-weight: var(--fw-500); 
+}
+.testimonials-text{
+    color: var(--White);
+    font-weight: var(--fw-600);
+}
+.testimonials-description-2{
+    color: var(--Grey-200);
+}
+.testimonials-3{
+    background-color: var(--White); 
+    grid-area: testimonials-3;
+}
+.testimonials-3 h3{
+    color: var(--Black);
+    font-weight: var(--fw-600); 
+}
+.testimonials-3 h4{
+    color: var(--Grey-200);
+    font-weight: var(--fw-500); 
+}
+.testimonials-text-2{
+    color: var(--Grey-500);
+    font-weight: var(--fw-600);
+}
+.testimonials-description-3{
+    color: var(--Grey-400);
+}
+.testimonials-4{
+    background-color: var(--White); 
+    grid-area: testimonials-4;
+}
+.testimonials-4 h3{
+    color: var(--Black);
+    font-weight: var(--fw-600); 
+}
+.testimonials-4 h4{
+    color: var(--Grey-500);
+    font-weight: var(--fw-500); 
+}
+.testimonials-description-4{
+    color: var(--Grey-400);
+}
+.testimonials-5{
+    background-color: var(--Dark-blue); 
+    grid-area: testimonials-5;
+}
+.testimonials-5 h3{
+    color: var(--White);
+    font-weight: var(--fw-600); 
+}
+.testimonials-5 h4{
+    color: var(--Grey-200);
+    font-weight: var(--fw-500); 
+}
+.testimonials-text-3{
+    color: var(--Grey-200);
+    font-weight: var(--fw-600);
+}
+.testimonials-description-5{
+    color: var(--Grey-400);
+}
+.testimonials-content img{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--White);
+}
+/* layout */
+
+.testimonials{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.testimonials-content{
+    display: flex;
+}
+.testimonials-category{
+    padding-left: 20px;
+}
+.testimonials-card{
+    padding: 30px;
+    border-radius: 5px;
+}
+.testimonials-wrapper{
+    display: grid;
+    grid-template-columns: repeat(4,240px);
+    grid-template-rows: repeat(4,300px);
+    justify-content: center;
+    grid-template-areas: 
+    "testimonials-1 testimonials-1 testimonials-2 testimonials-3"
+    "testimonials-4 testimonials-5 testimonials-5 testimonials-3";
+    grid-gap: 1rem;
+    width: 100vw;
+    height: 100vh;
+}
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+    margin-top: 5%;
+
+}
+
+.testimonials-1{
+    position: relative;
+}
+.testimonials-1 h1{
+    position: absolute;
+    top: 30%;
+}
+.testimonials-description{
+    position: absolute;
+    top: 60%;
+}
+
+
+
+
+.attribution a { 
+    color: hsl(228, 45%, 44%);
+} 
+@media(max-width:700px){
+    .testimonials-wrapper{
+        display: flex;
+        flex-direction: column;
+        width: 300px;
+        height: auto;
+        margin: 0 auto;
+    }
+    .testimonials{
+        margin-bottom: 10px;
+    }
+    .testimonials-image{
+        display: none;
+    }
+    .testimonials-1 h1{
+        position: static;
+        top: auto;
+        left: auto;
+    }
+    .testimonials-description{
+        position: static;
+        top: auto;
+        left: auto;
+    }
+    
+    
+
+}
